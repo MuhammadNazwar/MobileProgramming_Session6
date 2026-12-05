@@ -2,7 +2,7 @@
 # Session 6 - CRUD To Do List
 
 ## 1. Identitas Mahasiswa
-**Muhammad Nazwar Abdillah Putra** 41155050240029
+**Muhammad Nazwar Abdillah Putra** - 41155050240029
 
 ## 2. Deskripsi Proyek
 <p align="justify">
