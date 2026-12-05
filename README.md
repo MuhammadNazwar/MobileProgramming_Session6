@@ -8,7 +8,6 @@
 <p align="justify">
 CRUD To Do List merupakan proyek pengembangan aplikasi mobile sederhana menggunakan framework React Native dan Expo dengan memanfaatkan Firebase sebagai layanan basis data. Praktikum ini bertujuan untuk memahami penerapan konsep CRUD (Create, Read, Update, Delete) dalam pengembangan aplikasi mobile melalui pembuatan aplikasi pengelolaan daftar aktivitas atau tugas pengguna.
 </p>
-
 <p align="justify">
 Dalam aplikasi ini, pengguna dapat menambahkan aktivitas baru, melihat daftar aktivitas yang tersimpan, mengubah informasi aktivitas, serta menghapus data yang sudah tidak diperlukan. Pengembangan aplikasi mencakup pembuatan antarmuka pengguna (User Interface), pengelolaan data, penerapan operasi CRUD, serta integrasi Firebase Cloud Firestore sebagai basis data untuk menyimpan dan mengelola informasi aktivitas. Dengan integrasi tersebut, perubahan data dapat diperbarui dan ditampilkan secara langsung pada aplikasi.
 </p>
